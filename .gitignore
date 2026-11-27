@@ -1,0 +1,4 @@
+/vendor/*.AppImage
+/.env
+/data/
+/node_modules/

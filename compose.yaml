@@ -1,0 +1,16 @@
+services:
+  cherry:
+    build: .
+    platform: linux/amd64
+    init: true
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${CHERRY_PORT:-8080}:8080"
+    environment:
+      CHERRY_PASSWORD: ${CHERRY_PASSWORD:?Set CHERRY_PASSWORD to a unique password of at least 16 characters}
+      CHERRY_ORIGIN: ${CHERRY_ORIGIN:-http://127.0.0.1:8080}
+    volumes:
+      - cherry-profile:/data
+
+volumes:
+  cherry-profile:

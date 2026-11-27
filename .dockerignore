@@ -1,0 +1,9 @@
+*
+!Dockerfile
+!gateway.cjs
+!bridge.cjs
+!browser-shim.js
+!patch-asar.cjs
+!entrypoint.sh
+!vendor/
+!vendor/Cherry-Studio-CN-2.2.3-linux-x64.AppImage
